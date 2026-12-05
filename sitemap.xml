@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://shiftingkill.github.io/screencap-site/</loc><lastmod>2026-12-01</lastmod><priority>1.0</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url><loc>https://shiftingkill.github.io/screencap-site/</loc><lastmod>2026-12-04</lastmod><priority>1.0</priority></url>
+  <url><loc>https://shiftingkill.github.io/screencap-site/trailer.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://shiftingkill.github.io/screencap-site/media/trailer-poster.jpg</video:thumbnail_loc>
+      <video:title>ScreenCap+ trailer: snap, draw, record and stream with on-screen cameras</video:title>
+      <video:description>A 52-second tour of ScreenCap+, a screenshot and screen recording tool for Windows: capture cameras, on-screen marker, Snap all, stitched and per-camera recording, and live stream settings.</video:description>
+      <video:content_loc>https://shiftingkill.github.io/screencap-site/media/trailer.mp4</video:content_loc>
+      <video:duration>52</video:duration>
+      <video:publication_date>2026-12-04T00:00:00+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
   <url><loc>https://shiftingkill.github.io/screencap-site/support.html</loc><lastmod>2026-11-26</lastmod><priority>0.6</priority></url>
   <url><loc>https://shiftingkill.github.io/screencap-site/privacy.html</loc><lastmod>2026-11-26</lastmod><priority>0.3</priority></url>
 </urlset>
