@@ -3,22 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ScreenCap+ | Screenshot &amp; Screen Capture Tool for Windows with On-Screen Marker</title>
-<meta name="description" content="ScreenCap+ is a Windows screenshot tool: park resizable capture frames over charts or any screen area, draw on screen, and save every frame as a PNG with one hotkey.">
+<title>ScreenCap+ | Screenshot Tool &amp; Screen Recorder for Windows</title>
+<meta name="description" content="ScreenCap+ is a Windows screenshot tool and screen recorder: park capture frames on screen, draw on it, snap PNGs, record several regions as video, or stream live.">
 <link rel="canonical" href="https://shiftingkill.github.io/screencap-site/">
 <meta name="theme-color" content="#0f1115">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ScreenCap+">
-<meta property="og:title" content="ScreenCap+: Windows screenshot tool with capture frames and an on-screen marker">
-<meta property="og:description" content="Lightweight Windows screen capture with resizable camera frames, a multi-monitor on-screen marker, global hotkeys and stitched PNG export.">
+<meta property="og:title" content="ScreenCap+: Windows screenshot tool and screen recorder with on-screen cameras">
+<meta property="og:description" content="Lightweight Windows screen capture: resizable camera frames, an on-screen marker, stitched PNGs, multi-region video recording and live streaming.">
 <meta property="og:url" content="https://shiftingkill.github.io/screencap-site/">
 <meta property="og:image" content="https://shiftingkill.github.io/screencap-site/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="627">
 <meta property="og:image:alt" content="ScreenCap+ toolbar and two camera frames over four charts, one of them Renko">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ScreenCap+: Windows screenshot tool with capture frames and an on-screen marker">
-<meta name="twitter:description" content="Park capture frames on your screen, mark them up, and save exact-size PNGs in one click. $0.99 on the Microsoft Store.">
+<meta name="twitter:title" content="ScreenCap+: Windows screenshot tool and screen recorder with on-screen cameras">
+<meta name="twitter:description" content="Park capture frames on your screen, mark them up, snap exact-size PNGs, and record or stream them as video. $0.99 on the Microsoft Store.">
 <meta name="twitter:image" content="https://shiftingkill.github.io/screencap-site/img/og.jpg">
 <script type="application/ld+json">
 {
@@ -26,9 +26,9 @@
   "@type": "SoftwareApplication",
   "name": "ScreenCap+",
   "alternateName": "ScreenCap Plus",
-  "description": "Windows screenshot and screen capture tool. Park resizable capture frames over the screen areas you capture again and again, draw on screen with a marker, and save every frame as a PNG plus one stitched image with a single hotkey. No data collection, works offline.",
+  "description": "Windows screenshot tool and screen recorder. Park resizable capture frames over the screen areas you capture again and again, draw on screen with a marker, and save every frame as a PNG plus one stitched image with a single hotkey. Record all frames as one stitched video, record single frames to their own files at the same time, or stream live to YouTube, Twitch or any RTMP server. No data collection.",
   "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Screenshot tool",
+  "applicationSubCategory": "Screenshot tool and screen recorder",
   "operatingSystem": "Windows 10, Windows 11",
   "url": "https://shiftingkill.github.io/screencap-site/",
   "downloadUrl": "https://apps.microsoft.com/detail/9nf5xd65mq2s?hl=en-US&gl=US",
@@ -39,7 +39,8 @@
     "https://shiftingkill.github.io/screencap-site/img/hero-cameras.png",
     "https://shiftingkill.github.io/screencap-site/img/hero.png",
     "https://shiftingkill.github.io/screencap-site/img/marker.png",
-    "https://shiftingkill.github.io/screencap-site/img/camera.png"
+    "https://shiftingkill.github.io/screencap-site/img/camera.png",
+    "https://shiftingkill.github.io/screencap-site/img/rec-stitched-20.webp"
   ],
   "featureList": [
     "Resizable screenshot frames on every monitor",
@@ -48,6 +49,12 @@
     "On-screen marker with fade, hold, undo and redo",
     "Saved layouts per monitor",
     "Pixel, inch and mm size presets up to 8K",
+    "Screen recording: all frames as one stitched video",
+    "Record single frames to their own video files at the same time",
+    "Separate frame rate and encoder for stitched and single-frame video, 1 to 144 fps",
+    "GPU video encoding (AMD, NVIDIA, Intel) with a processor fallback",
+    "Timelapse / CCTV recording: one frame a second, a new file every hour",
+    "Live stream to YouTube, Twitch or any RTMP server",
     "No data collection; online only for a live stream you start"
   ],
   "offers": { "@type": "Offer", "price": "0.99", "priceCurrency": "USD", "url": "https://apps.microsoft.com/detail/9nf5xd65mq2s?hl=en-US&gl=US" },
@@ -100,7 +107,7 @@
 <div class="wrap">
   <header>
     <h1>Screen<span>Cap+</span></h1>
-    <p class="lead">A lightweight screenshot and screen capture tool for Windows: park little camera frames on your screen, mark up what is under them, and save exact-size PNGs without ever freezing the display.</p>
+    <p class="lead">A lightweight screenshot tool and screen recorder for Windows: park little camera frames on your screen, mark up what is under them, save exact-size PNGs, and record or live stream the same frames as video, without ever freezing the display.</p>
     <p class="get"><a class="store" href="https://apps.microsoft.com/detail/9nf5xd65mq2s?hl=en-US&amp;gl=US"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200" alt="Get ScreenCap+ from the Microsoft Store"></a><span>$0.99 &middot; Windows 10/11</span></p>
   </header>
 
@@ -127,6 +134,50 @@
   </section>
 
   <section>
+    <h2>Record your screen: every camera as one video</h2>
+    <p class="sub">Press <b>&#9679; Rec</b> on the toolbar (<kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>R</kbd>) and every camera is recorded as one stitched video, laid out as on screen with the gaps squeezed out. This frame from the trailer is twenty cameras on a 4K trading layout going into a single recording. Cameras you move, or that follow a window, keep recording from their new place.</p>
+    <img src="img/rec-stitched-20.webp" alt="Twenty ScreenCap+ cameras over trading charts being recorded as one stitched video" width="1600" height="900" loading="lazy">
+  </section>
+
+  <section>
+    <div class="row">
+      <div class="pic"><img src="img/rec-cameras.webp" alt="Three ScreenCap+ cameras with red recording frames and the Rec and Live tick boxes on a camera bar" width="1600" height="900" loading="lazy"></div>
+      <div>
+        <h2>Record several screen regions at once</h2>
+        <ul>
+          <li><b>One camera, its own file.</b> Press the dot on a camera's bar and that camera gets its own video, alongside the stitched recording.</li>
+          <li><b>Different settings for each.</b> For example 12 frames a second for the stitched video and 60 for one chart, each with its own encoder.</li>
+          <li><b>Rec and Live tick boxes</b> on every camera bar choose which cameras are in the stitched recording and which are in the live stream, while it runs.</li>
+          <li><b>Stop one, stop all cameras, or stop everything</b> from the toolbar.</li>
+          <li><b>Coloured recording frames</b> show what is being recorded. They are on screen only, never in the video; pick the colours and thickness or switch them off.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="row flip">
+      <div class="pic"><img src="img/rec-review.webp" alt="A single-camera ScreenCap+ recording at 60 frames a second opened next to the stitched recording" width="1600" height="900" loading="lazy"></div>
+      <div>
+        <h2>Video settings that fit the job</h2>
+        <ul>
+          <li><b>Frame rate from 1 to 144.</b> A small FPS counter on screen shows what the video is really getting; it is never in the video.</li>
+          <li><b>Graphics card encoding</b> on AMD, NVIDIA and Intel when the picture fits, with a processor fallback. Recordings are H.264 MP4 files that every player opens.</li>
+          <li><b>Charts preset:</b> 12 frames a second at high quality, small files for hours of screen time.</li>
+          <li><b>Timelapse / CCTV preset:</b> one frame a second, a new file every hour, optional delete after a number of days.</li>
+          <li><b>Mouse pointer</b> in the recording, or switched off.</li>
+          <li><b>Screenshots keep working</b> while you record: Snap all still saves every camera.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Live stream the same picture</h2>
+    <p class="sub"><b>Live</b> sends the stitched picture to YouTube, Twitch or any RTMP server with your stream key, which is stored encrypted on your PC. It can record at the same time, and the Live tick box on each camera decides what viewers see. This is the only time ScreenCap+ goes online.</p>
+  </section>
+
+  <section>
     <h2>Two monitors, twenty-three cameras, one image</h2>
     <p class="sub">The same Snap all on a bigger desk: twenty charts on a 4K screen and three more on a second monitor, each with its own named camera. This is the stitched image exactly as ScreenCap+ saved it, borders trimmed and gaps squeezed out.</p>
     <img src="img/stitched-23.webp" alt="One stitched ScreenCap+ image of twenty-three trading charts captured from two monitors" width="2400" height="951" loading="lazy">
@@ -134,7 +185,7 @@
 
   <section>
     <h2>Auto-size: click a window, the camera fits it</h2>
-    <p class="sub">New in version 1.2, arriving as a Store update. Press <b>Auto-size</b> on a camera and click a window: click inside a chart or pane and the camera takes just that area, click the frame or title and it takes the whole window. It trims the border line, then follows the window if you move or resize it. The note below was drawn with the ScreenCap+ marker.</p>
+    <p class="sub">Press <b>Auto-size</b> on a camera and click a window: click inside a chart or pane and the camera takes just that area, click the frame or title and it takes the whole window. It trims the border line, then follows the window if you move or resize it. The note below was drawn with the ScreenCap+ marker.</p>
     <img src="img/auto-size.webp" alt="Three ScreenCap+ cameras fitted exactly to three trading charts, with a hand-drawn marker note pointing at the Following button on a camera bar" width="1748" height="871" loading="lazy">
   </section>
 
@@ -210,6 +261,7 @@
     <p class="sub">Work from any application. Every action is listed with its hotkey in the <b>&#9662;</b> menu at the right end of the toolbar (also on the tray icon), and <b>Keyboard shortcuts&hellip;</b> there lets you change any of them.</p>
     <div class="keys">
       <div class="key"><kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>S</kbd><p>Snap all cameras</p></div>
+      <div class="key"><kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>R</kbd><p>Start or stop recording</p></div>
       <div class="key"><kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>D</kbd><p>Toggle the marker</p></div>
       <div class="key"><kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>X</kbd><p>Clear the marker</p></div>
       <div class="key"><kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>Z</kbd><p>Undo the last stroke</p></div>
