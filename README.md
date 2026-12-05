@@ -6,6 +6,8 @@ land straight in a folder.
 
 **Homepage:** https://shiftingkill.github.io/screencap-site/
 
+**Get it:** [ScreenCap+ on the Microsoft Store](https://apps.microsoft.com/detail/9nf5xd65mq2s?hl=en-US&gl=US)
+
 ![ScreenCap+ overview](img/hero-cameras.png)
 
 ![ScreenCap+ toolbar](img/toolbar.png)
